@@ -1,0 +1,4 @@
+interface:
+  display_name: "Store Screenshot Mockups"
+  short_description: "Create platform-store-safe screenshots from real captures."
+  default_prompt: "Prepare store screenshot mockups from real device or simulator captures while preserving the actual app UI."
