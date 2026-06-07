@@ -99,6 +99,15 @@ No dark mode unless the shipped app supports it.
 No invented features, no unrelated content, no gibberish UI text.
 ```
 
+## Visual Direction
+
+When creating designed mockups or interpreting examples supplied by the user, read
+`references/visual-direction.md`. Use the examples for composition, typography,
+layering, device placement, background treatment, and annotation style only.
+
+The real app screenshot remains authoritative. Do not use visual examples to
+change the app UI, theme, content, features, navigation, or store claims.
+
 ## Recommended Folders
 
 ```text
